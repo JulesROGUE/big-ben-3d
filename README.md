@@ -69,7 +69,7 @@ Le modèle a été mesuré et comparé à ces images. Elles restent sur Wikimedi
 | Palais (contexte) | Ailes, Speaker's House, façade sur la Tamise à pavillons, Westminster Hall, tour centrale, tour Victoria (simplifiés) | d'après la vue aérienne |
 | Site | Pont de Westminster à 7 arches vertes, Tamise et quais, Bridge Street, New Palace Yard (grilles noir et or), Parliament Square, platanes en `InstancedMesh` | ≈ 1,8 km de décor |
 
-Toutes les pièces sont regroupées par matériau puis fusionnées avec `mergeGeometries` : la scène tient en moins de 100 draw calls. Le rendu se fait **à la demande** (au chargement, quand la caméra bouge, pendant les transitions) : pas de boucle d'animation permanente. Les dimensions et leurs sources sont regroupées dans [`src/model/dimensions.js`](src/model/dimensions.js).
+La tour seule compte 725 pièces. Toutes sont regroupées par matériau puis fusionnées avec `mergeGeometries` : la scène entière tient en moins de 100 draw calls. Le rendu se fait **à la demande** (au chargement, quand la caméra bouge, pendant les transitions) : pas de boucle d'animation permanente. Les dimensions et leurs sources sont regroupées dans [`src/model/dimensions.js`](src/model/dimensions.js).
 
 ## Commandes
 
@@ -88,11 +88,11 @@ Les aiguilles des quatre cadrans affichent l'heure de Londres, mise à jour tout
 
 Téléchargez la dernière version sur la page [**Releases**](https://github.com/JulesROGUE/big-ben-3d/releases/latest).
 
-- **Windows** : téléchargez l'exécutable portable `…-portable.exe` et lancez-le, sans installation.
+- **Windows** : téléchargez l'exécutable portable `Big.Ben.3D-1.0.0-portable.exe` et lancez-le, sans installation.
   L'exécutable n'est pas signé : si Windows SmartScreen affiche un avertissement, cliquez sur « Informations complémentaires » puis « Exécuter quand même ».
 - **Linux** :
-  - **AppImage** : `chmod +x Big*.AppImage` puis lancez le fichier ;
-  - **.deb** (Debian, Ubuntu…) : `sudo apt install ./big-ben-3d_*.deb`.
+  - **AppImage** : `chmod +x Big.Ben.3D-1.0.0-linux-x86_64.AppImage` puis `./Big.Ben.3D-1.0.0-linux-x86_64.AppImage` ;
+  - **.deb** (Debian, Ubuntu…) : `sudo apt install ./Big.Ben.3D-1.0.0-linux-amd64.deb`.
 
 ## Développement
 
@@ -123,7 +123,7 @@ src/
 
 ## Sources
 
-- Wikipédia (en), [Big Ben](https://en.wikipedia.org/wiki/Big_Ben) : hauteur (96,3 m), base (12,2 m), cadrans (6,9 m, centrés à 54,9 m), aiguilles, inscription, restauration 2017-2022 et retour du bleu de Prusse.
+- Wikipédia (en), [Big Ben](https://en.wikipedia.org/wiki/Big_Ben) : hauteur (96,3 m), base (12,2 m), cadrans (6,9 m, centrés à 54,9 m), aiguilles, inscription, dernière restauration et retour du bleu de Prusse.
 - UK Parliament, [Facts and figures: Big Ben and Elizabeth Tower](https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/) : 96 m, cadrans de 7 m, 324 verres par cadran, 334 marches jusqu'au beffroi, cloche de 13,7 t.
 - Wikimedia Commons : images de référence listées plus haut.
 
